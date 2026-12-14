@@ -5,7 +5,7 @@
 #  - same with environmental/host nodes (province, ecosystem, age class,
 #    sex): arcs between pathogens that persist are not explained by those
 #  - sign of each arc from the conditional odds ratio
-# Manuscript items: Appendix S1 Section S6; Figure S4 (figS4_bayesian_networks.R)
+# Manuscript items: Supplementary Note 6; Supplementary Fig. 4 (figS4_bayesian_networks.R)
 # Run from the project root (folder containing code/, data/, resultats/, figures/), e.g. source("code/run_all.R").
 #######################################################################
 suppressMessages({library(bnlearn)})

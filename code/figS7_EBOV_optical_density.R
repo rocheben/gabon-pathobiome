@@ -1,5 +1,5 @@
 #######################################################################
-# Figure S7 - EBOV IgG optical density by serological and Plasmodium status (data)
+# Supplementary Fig. 7 - EBOV IgG optical density by serological and Plasmodium status (data)
 # Run from the project root (folder containing code/, data/, resultats/, figures/), e.g. source("code/run_all.R").
 #######################################################################
 source("code/save_figure.R", local = TRUE)

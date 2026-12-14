@@ -1,5 +1,5 @@
 #######################################################################
-# Figure S5 - Individual-level residual associations, Hmsc model with nine pathogen
+# Supplementary Fig. 5 - Individual-level residual associations, Hmsc model with nine pathogen
 #             groups (resultats/T9_hmsc_associations_9.csv); only supported associations coloured
 # Run from the project root (folder containing code/, data/, resultats/, figures/), e.g. source("code/run_all.R").
 #######################################################################

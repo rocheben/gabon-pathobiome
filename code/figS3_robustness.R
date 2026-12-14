@@ -1,5 +1,5 @@
 #######################################################################
-# Figure S3 - Key associations across model specifications (resultats/T11)
+# Supplementary Fig. 3 - Key associations across model specifications (resultats/T11)
 # Run from the project root (folder containing code/, data/, resultats/, figures/), e.g. source("code/run_all.R").
 #######################################################################
 suppressMessages({library(ggplot2)}); source("code/save_figure.R", local = TRUE)

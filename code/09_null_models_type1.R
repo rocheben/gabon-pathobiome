@@ -9,7 +9,7 @@
 #  D. Simulation: false-positive rate of the three ASA null models when
 #     pathogens are independent within individuals but prevalence varies
 #     among villages and age classes (the confounding scenario)
-# Manuscript items: Table S3 (FDR); Table S4; Figure S2a (figS2_null_benchmark.R)
+# Manuscript items: Supplementary Table 3 (FDR); Supplementary Table 4; Supplementary Fig. 2a (figS2_null_benchmark.R)
 # Run from the project root (folder containing code/, data/, resultats/, figures/), e.g. source("code/run_all.R").
 #######################################################################
 suppressMessages({library(blme); library(splines)})

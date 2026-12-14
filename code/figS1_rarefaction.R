@@ -1,5 +1,5 @@
 #######################################################################
-# Figure S1 - Rarefaction of association screening (resultats/T5_ASA_rarefaction*.csv)
+# Supplementary Fig. 1 - Rarefaction of association screening (resultats/T5_ASA_rarefaction*.csv)
 # Run from the project root (folder containing code/, data/, resultats/, figures/), e.g. source("code/run_all.R").
 #######################################################################
 suppressMessages(library(ggplot2)); source("code/save_figure.R", local = TRUE)

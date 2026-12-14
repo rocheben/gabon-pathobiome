@@ -1,7 +1,7 @@
 #######################################################################
 # 02 - Pairwise associations: crude (Fisher) and adjusted (GLMM with
 #      age, sex and a village random effect = shared exposure control)
-# Manuscript items: Table S2; Figure 3 (fig3_pairwise.R); Figure 2b (via 12_scales.R)
+# Manuscript items: Supplementary Table 2; Figure 3 (fig3_pairwise.R); Figure 2b (via 12_scales.R)
 # Run from the project root (folder containing code/, data/, resultats/, figures/), e.g. source("code/run_all.R").
 #######################################################################
 suppressMessages({library(lme4)})

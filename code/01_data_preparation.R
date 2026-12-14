@@ -1,7 +1,7 @@
 #######################################################################
 # 01 - Data preparation and descriptive analysis of the pathogen community
 # Gabon pathobiome (Abbate et al.)
-# Manuscript items: Table S1; Figure 1 (tables read by fig1_community_structure.R)
+# Manuscript items: Supplementary Table 1; Figure 1 (tables read by fig1_community_structure.R)
 # Run from the project root (folder containing code/, data/, resultats/, figures/), e.g. source("code/run_all.R").
 #######################################################################
 dir.create("resultats", showWarnings = FALSE); dir.create("figures", showWarnings = FALSE)
@@ -32,7 +32,7 @@ d$village <- factor(d$village)
 d$dept    <- factor(d$dept)
 saveRDS(list(d = d, patho12 = patho12, patho10 = patho10, lab = lab, guild = guild), "resultats/prepped.rds")
 
-# ---- Table S1: prevalence per pathogen
+# ---- Supplementary Table 1: prevalence per pathogen
 tab1 <- do.call(rbind, lapply(c(patho10, "Pfalci","Pmalariae","Povale"), function(p) {
   x <- d[[p]]; n <- sum(!is.na(x)); k <- sum(x == 1, na.rm = TRUE)
   ci <- binom.test(k, n)$conf.int

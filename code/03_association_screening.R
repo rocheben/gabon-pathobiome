@@ -12,7 +12,7 @@
 #                    46-60, >60). Also removes cumulative-exposure (age) signal
 #                    of serological markers.
 #  95% global confidence envelope (boot::envelope) as in the original code.
-# Manuscript items: Table S3; Figure 4 (fig4_association_screening.R)
+# Manuscript items: Supplementary Table 3; Figure 4 (fig4_association_screening.R)
 # Run from the project root (folder containing code/, data/, resultats/, figures/), e.g. source("code/run_all.R").
 #######################################################################
 suppressMessages({library(boot)})

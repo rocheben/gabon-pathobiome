@@ -1,7 +1,7 @@
 #######################################################################
 # 06 - Village level: village-level prevalence correlations and
 #      habitat differences in pathogen community composition
-# Manuscript items: Appendix S1 Section S8; Figure S6 (figS6_village_EBOV_Plasmodium.R)
+# Manuscript items: Supplementary Note 8; Supplementary Fig. 6 (figS6_village_EBOV_Plasmodium.R)
 # Run from the project root (folder containing code/, data/, resultats/, figures/), e.g. source("code/run_all.R").
 #######################################################################
 P <- readRDS("resultats/prepped.rds"); d <- P$d; lab <- P$lab

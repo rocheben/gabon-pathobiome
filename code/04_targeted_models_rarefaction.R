@@ -1,7 +1,7 @@
 #######################################################################
 # 04 - Targeted models of specific associations with
 #      exposure covariates, and ASA rarefaction robustness
-# Manuscript items: Table S5; Figure S1 (figS1_rarefaction.R)
+# Manuscript items: Supplementary Table 5; Supplementary Fig. 1 (figS1_rarefaction.R)
 # Run from the project root (folder containing code/, data/, resultats/, figures/), e.g. source("code/run_all.R").
 #######################################################################
 suppressMessages({library(lme4)})

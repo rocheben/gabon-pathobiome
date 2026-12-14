@@ -1,5 +1,5 @@
 #######################################################################
-# Figure S2 - Benchmark of null models: (a) type I error (resultats/T12), (b) power (resultats/T13)
+# Supplementary Fig. 2 - Benchmark of null models: (a) type I error (resultats/T12), (b) power (resultats/T13)
 # Run from the project root (folder containing code/, data/, resultats/, figures/), e.g. source("code/run_all.R").
 #######################################################################
 suppressMessages(library(ggplot2)); source("code/save_figure.R", local = TRUE)

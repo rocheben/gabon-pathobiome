@@ -2,7 +2,7 @@
 # 07 - Ebola IgG optical density (ebola_DO) by malaria status:
 #      does malaria shift the whole OD distribution (non-specific
 #      reactivity) or only the proportion of clear positives?
-# Manuscript items: Table S9; Figure S7 (figS7_EBOV_optical_density.R)
+# Manuscript items: Supplementary Table 9; Supplementary Fig. 7 (figS7_EBOV_optical_density.R)
 # Run from the project root (folder containing code/, data/, resultats/, figures/), e.g. source("code/run_all.R").
 #######################################################################
 suppressMessages(library(lme4))

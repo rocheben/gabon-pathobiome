@@ -1,5 +1,5 @@
 #######################################################################
-# Figure S4 - Model-averaged Bayesian networks, 10 pathogen groups, without and
+# Supplementary Fig. 4 - Model-averaged Bayesian networks, 10 pathogen groups, without and
 #             with environmental and host nodes (resultats/T6_BN_arc_strength.csv)
 # Run from the project root (folder containing code/, data/, resultats/, figures/), e.g. source("code/run_all.R").
 #######################################################################

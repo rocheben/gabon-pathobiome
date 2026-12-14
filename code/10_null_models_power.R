@@ -6,7 +6,7 @@
 #  Power = share of simulated datasets in which the A+B co-infection
 #  combinations (110 and 111) are flagged in excess outside the envelope.
 #  Type I error: see 09_null_models_type1.R (T12).
-# Manuscript items: Table S4; Figure S2b (figS2_null_benchmark.R)
+# Manuscript items: Supplementary Table 4; Supplementary Fig. 2b (figS2_null_benchmark.R)
 # Run from the project root (folder containing code/, data/, resultats/, figures/), e.g. source("code/run_all.R").
 #######################################################################
 source("code/setup.R")  # installs missing packages, loads pbapply (progress bars)

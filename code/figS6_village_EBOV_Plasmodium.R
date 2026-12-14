@@ -1,5 +1,5 @@
 #######################################################################
-# Figure S6 - Village prevalence of Plasmodium and EBOV IgG (resultats/T7_village_prevalence.csv)
+# Supplementary Fig. 6 - Village prevalence of Plasmodium and EBOV IgG (resultats/T7_village_prevalence.csv)
 # Run from the project root (folder containing code/, data/, resultats/, figures/), e.g. source("code/run_all.R").
 #######################################################################
 suppressMessages(library(ggplot2)); source("code/save_figure.R", local = TRUE)

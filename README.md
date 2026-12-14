@@ -8,7 +8,7 @@ Repository: https://github.com/rocheben/gabon-pathobiome
 - `data/` – survey data (`gabondata_master_utf8.csv`, UTF-8 copy of the Mac Roman encoded original) and complete-case files
 - `code/` – analysis scripts (01–12), `asa_functions.R`, one script per figure, `save_figure.R` (figure export helper) and `run_all.R`
 - `resultats/` – result tables written by the analysis scripts (the values reported in the manuscript)
-- `figures/` – figures written by the figure scripts, named after their number in the manuscript and in SI Appendix, each as a vector SVG and a 600 dpi PNG
+- `figures/` – figures written by the figure scripts, named after their number in the manuscript and in the Supplementary Information, each as a vector SVG and a 600 dpi PNG
 
 ## Reproducing the analyses
 All paths are relative to this folder. In R (4.3.3 or later), run (the working directory is set to this folder automatically):
@@ -25,31 +25,38 @@ model-fitting packages, results can differ slightly: optimiser rounding in the G
 variation in the Hmsc MCMC (`11`, `12`), where pairs whose posterior support lies close to the 0.95/0.05 threshold
 can switch between supported and not supported. The tables in `resultats/` are those reported in the manuscript.
 
+Last full re-run (December 2026, R 4.5.2 on macOS arm64; lme4 1.1-38, blme 1.0-8, bnlearn 5.2.1, Hmsc 3.3-7,
+ggplot2 4.0.1): all tables were reproduced, identical up to floating-point rounding, except the Hmsc outputs (`T9_*`, `T14`)
+and the penalised models of `T10`. In `T10` some ill-conditioned fits changed, but no pair changed significance. In the
+nine-group Hmsc model, four associations near the support threshold changed status, among them DENV–*Plasmodium* and
+DENV–HTLV (support 0.044 and 0.043 instead of 0.054 and 0.053), and variance shares changed by up to 10 percentage
+points. Re-running on the same machine gives identical Hmsc output.
+
 | Script | Content | Manuscript items |
 |---|---|---|
-| 01_data_preparation | variables, prevalence, infections per host | Table S1 |
-| 02_pairwise | crude and adjusted pairwise models | Table S2 |
-| 03_association_screening (+ asa_functions) | association screening under three null models | Table S3 |
-| 04_targeted_models_rarefaction | targeted models, rarefaction | Table S5 |
-| 05_bayesian_networks | Bayesian networks | Section S6 |
-| 06_village_scale | village prevalence and correlations | Section S8 |
-| 07_ebov_optical_density | EBOV IgG optical density and thresholds | Table S9 |
-| 08_robustness | robustness of key associations, E-values, penalised models | Table 1, Table S2 |
-| 09_null_models_type1 | FDR across combinations, type I error simulation | Table S4 |
-| 10_null_models_power | power simulation | Table S4 |
-| 11_hmsc_jsdm | joint species distribution model (9 and 10 pathogen groups) | Tables S6, S7 |
-| 12_scales | variance partitioning summary, scale concordance | Table S8 |
+| 01_data_preparation | variables, prevalence, infections per host | Supplementary Table 1 |
+| 02_pairwise | crude and adjusted pairwise models | Supplementary Table 2 |
+| 03_association_screening (+ asa_functions) | association screening under three null models | Supplementary Table 3 |
+| 04_targeted_models_rarefaction | targeted models, rarefaction | Supplementary Table 5 |
+| 05_bayesian_networks | Bayesian networks | Supplementary Note 6 |
+| 06_village_scale | village prevalence and correlations | Supplementary Note 8 |
+| 07_ebov_optical_density | EBOV IgG optical density and thresholds | Supplementary Table 9 |
+| 08_robustness | robustness of key associations, E-values, penalised models | Table 1, Supplementary Table 2 |
+| 09_null_models_type1 | FDR across combinations, type I error simulation | Supplementary Table 4 |
+| 10_null_models_power | power simulation | Supplementary Table 4 |
+| 11_hmsc_jsdm | joint species distribution model (9 and 10 pathogen groups) | Supplementary Tables 6, 7 |
+| 12_scales | variance partitioning summary, scale concordance | Supplementary Table 8 |
 | fig1_community_structure | prevalence by ecosystem, infections per host | Figure 1 |
 | fig2_scales | variance partitioning, village vs individual scale | Figure 2 |
 | fig3_pairwise | pairwise associations | Figure 3 |
 | fig4_association_screening | multi-species associations under three nulls | Figure 4 |
-| figS1_rarefaction | rarefaction of association screening | Figure S1 |
-| figS2_null_benchmark | false-positive rate and power of the null models | Figure S2 |
-| figS3_robustness | odds ratios under alternative specifications | Figure S3 |
-| figS4_bayesian_networks | model-averaged Bayesian networks | Figure S4 |
-| figS5_hmsc_residual | residual associations in the joint model | Figure S5 |
-| figS6_village_EBOV_Plasmodium | village EBOV IgG vs *Plasmodium* prevalence | Figure S6 |
-| figS7_EBOV_optical_density | EBOV IgG optical density | Figure S7 |
+| figS1_rarefaction | rarefaction of association screening | Supplementary Fig. 1 |
+| figS2_null_benchmark | false-positive rate and power of the null models | Supplementary Fig. 2 |
+| figS3_robustness | odds ratios under alternative specifications | Supplementary Fig. 3 |
+| figS4_bayesian_networks | model-averaged Bayesian networks | Supplementary Fig. 4 |
+| figS5_hmsc_residual | residual associations in the joint model | Supplementary Fig. 5 |
+| figS6_village_EBOV_Plasmodium | village EBOV IgG vs *Plasmodium* prevalence | Supplementary Fig. 6 |
+| figS7_EBOV_optical_density | EBOV IgG optical density | Supplementary Fig. 7 |
 
 ## License
 

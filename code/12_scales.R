@@ -7,7 +7,7 @@
 #      (Spearman correlation of village prevalences, partial on ecosystem)
 #      versus individual-scale association (adjusted log OR, age, sex and
 #      village). Concordance between scales.
-# Manuscript items: Table S8; Figure 2 (fig2_scales.R)
+# Manuscript items: Supplementary Table 8; Figure 2 (fig2_scales.R)
 # Run from the project root (folder containing code/, data/, resultats/, figures/), e.g. source("code/run_all.R").
 #######################################################################
 P <- readRDS("resultats/prepped.rds"); lab <- P$lab

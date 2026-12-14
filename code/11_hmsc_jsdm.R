@@ -6,7 +6,7 @@
 #  (residual within-host co-occurrence). Individual-level residual
 #  associations with >= 95% posterior support are the JSDM analogue of
 #  "associations not explained by shared exposure".
-# Manuscript items: Tables S6 and S7; Figure S5 (figS5_hmsc_residual.R); Figure 2a (via 12_scales.R)
+# Manuscript items: Supplementary Tables 6 and 7; Supplementary Fig. 5 (figS5_hmsc_residual.R); Figure 2a (via 12_scales.R)
 # Run from the project root (folder containing code/, data/, resultats/, figures/), e.g. source("code/run_all.R").
 #######################################################################
 suppressMessages({library(Hmsc)})
